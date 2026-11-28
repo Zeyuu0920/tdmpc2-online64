@@ -1,0 +1,29 @@
+defaults:
+  - config_bisk_myo_dog64
+  - _self_
+
+device: cuda
+workers: 8
+planner_tasks_per_batch: 4
+exp_name: online64
+steps: 20000  # Rounds. One transition per training task per round.
+batch_size: 128
+random_rounds: 500
+updates_per_round: 1
+replay_per_task: 4096
+episodic: true
+compile: false
+enable_wandb: false
+save_video: false
+log_freq: 100
+eval_freq: 5000
+eval_episodes: 1
+checkpoint_freq: 1000
+resume: false
+smoke: false
+hydra:
+  run:
+    dir: .
+  output_subdir: null
+  job:
+    chdir: false

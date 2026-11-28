@@ -1,0 +1,18 @@
+defaults:
+  - online
+  - _self_
+
+exp_name: smoke
+smoke: true
+steps: 256
+random_rounds: 3
+batch_size: 64
+replay_per_task: 256
+log_freq: 1
+eval_freq: 0
+checkpoint_freq: 0
+planner_tasks_per_batch: 4
+num_samples: 16
+num_elites: 4
+num_pi_trajs: 2
+iterations: 1

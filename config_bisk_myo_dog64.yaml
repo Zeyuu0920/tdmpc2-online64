@@ -1,0 +1,5 @@
+defaults:
+  - config_bisk_myohand34
+  - _self_
+
+task: bisk_myo_dog64

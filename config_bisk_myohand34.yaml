@@ -1,0 +1,9 @@
+defaults:
+  - config
+  - _self_
+
+# Bisk 8b6bd88d, Gym 0.26.2 and MyoSuite 2.5.0. The split lives in common/bisk_myohand.py.
+task: bisk_myohand34
+obs: state
+model_size: 5
+myosuite_native_episodes: true
